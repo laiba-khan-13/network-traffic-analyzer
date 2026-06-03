@@ -9,6 +9,7 @@ I made this tool to watch the "mail" going through my computer's network. It cat
 - Where they're going  
 - What type they are (TCP, UDP, etc.)
 - How big they are
+  
 
 Then it draws some pretty charts so I can actually see what's happening instead of just reading boring numbers!
 
