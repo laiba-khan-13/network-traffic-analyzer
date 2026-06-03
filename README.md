@@ -1,28 +1,19 @@
-#  Network Traffic Analyzer
+ Network Traffic Analyzer
 
-A simple Python tool to capture and analyze network packets!
+Hey! This is my first Python project — a simple network traffic analyzer I built while learning about cybersecurity and networking.
 
-## What It Does
-- Catches network packets (like tiny data envelopes)
-- Shows where they come from and go
-- Draws pretty charts
-- Saves everything to a spreadsheet
+ What It Actually Does
 
-## How to Use
-1. Install Python
-2. Run: `pip install -r requirements.txt`
-3. Run: `python analyzer.py`
-4. Type how many packets to catch
-5. See the results!
+I made this tool to watch the "mail" going through my computer's network. It catches tiny data packets and tells me:
+ Where they're coming from
+- Where they're going  
+- What type they are (TCP, UDP, etc.)
+- How big they are
 
-## Files
-- `analyzer.py` - Main program
-- `packet_capture.py` - Catches packets
-- `visualizer.py` - Draws charts
-- `requirements.txt` - Needed tools
+Then it draws some pretty charts so I can actually see what's happening instead of just reading boring numbers!
 
-##  Note
-You might need to run as Administrator/root to capture packets!
+ How to Run It
 
-##  Example Output
-[Add screenshots here after you run it!]
+1. Make sure you have Python installed
+2. Install the stuff I used:
+   pip install scapy pandas matplotlib
